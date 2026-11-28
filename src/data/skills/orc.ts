@@ -1,0 +1,68 @@
+import type { SkillNodeDef } from './types';
+
+/** Odnoga orków: szał i horda, gęsto pod pniem. */
+export const orcBranch: SkillNodeDef[] = [
+  {
+    id: 'orc-rage',
+    name: 'Szał',
+    effect: 'Wieże biją mocniej, gdy wróg jest blisko bazy.',
+    cost: 1,
+    x: -1.25,
+    y: 1.75,
+    requires: ['wall'],
+  },
+  {
+    id: 'orc-drum',
+    name: 'Bęben',
+    effect: 'Szał przechodzi na sąsiednie wieże.',
+    cost: 1,
+    x: -1.75,
+    y: 2.3,
+    requires: ['orc-rage'],
+  },
+  {
+    id: 'orc-mob',
+    name: 'Horda',
+    effect: 'Tańsze stawianie wież.',
+    cost: 1,
+    x: 0.2,
+    y: 2.0,
+    requires: ['crew'],
+  },
+  {
+    id: 'orc-boss',
+    name: 'Wódz',
+    effect: 'Jedna wieża na poziom strzela podwójnie.',
+    cost: 1,
+    x: 0.75,
+    y: 2.5,
+    requires: ['orc-mob'],
+  },
+  {
+    id: 'orc-loot',
+    name: 'Łup',
+    effect: 'Więcej złota za pokonanego wroga.',
+    cost: 1,
+    x: 1.4,
+    y: 1.75,
+    requires: ['trap'],
+  },
+  {
+    id: 'orc-banner',
+    name: 'Sztandar',
+    effect: 'Łup rośnie z każdą kolejną falą.',
+    cost: 1,
+    x: 1.95,
+    y: 2.25,
+    requires: ['orc-loot'],
+  },
+  {
+    id: 'orc-charge',
+    name: 'Szarża',
+    effect: 'Na początku fali jedna wieża strzela od razu.',
+    cost: 1,
+    x: 2.1,
+    y: 0.75,
+    requires: ['trade'],
+  },
+];

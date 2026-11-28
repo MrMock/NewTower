@@ -1,0 +1,2 @@
+Tu wrzuć pętlę menu, na przykład menu.ogg.
+Odtwarzanie: audio.playMusic('assets/music/menu.ogg') w src/audio/AudioBus.ts.
